@@ -1,29 +1,35 @@
-# 李秋惠 · Qiuhui Li
+# 你好，我是秋惠 👋
 
-I build small tools and hands-on lessons for robotics developers.
+学了五年建筑，又跑去北大学了两年软件工程。
 
-我在上海新东方教过编程，后来负责少儿编程与机器人业务。现在我把自己搭机械臂、检查训练数据时遇到的问题，做成别人也能动手验证的小实验。
+毕业后在新东方教小朋友写代码、搭机器人，后来做过 AI 产品经理。现在自己也在折腾机器人，偶尔参加黑客松，更多时候在尝试把脑子里冒出来的各种奇怪想法做出来。
 
-## 选一个问题试试
+我一直很好奇，技术能给普通人的生活带来哪些具体的改变？
 
-点击问题查看代码。练习包解压后打开 `index.html`，无需安装开发环境。
+## 🦾 最近在折腾机械臂
 
-**[总帧数对得上，为什么动作却配错了画面？](https://github.com/Qiuhui-China/robot-data-inspector)**<br>
-用四帧画面复现串帧，再用 Python 工具核对每段视频的帧数与动作行数。 [Robot Data Inspector · 下载练习包](https://github.com/Qiuhui-China/robot-data-inspector/archive/refs/heads/main.zip)
+为了让一台 SO-101 学会把药盒放进纸盒，我采集了 50 条示范数据，训练了一个 ACT 模型。
 
-**[训练步数更多，Loss 更低，就该换模型吗？](https://github.com/Qiuhui-China/so101-act-lab)**<br>
-在同一组 SO-101 示范上比较两个 ACT 模型。验证损失下降，夹爪预测越界率却从 11.30% 升到 16.46%。 [SO-101 ACT Lab · 下载练习包](https://github.com/Qiuhui-China/so101-act-lab/archive/refs/heads/main.zip)
+训练过程中发现了一件挺有意思的事。模型的 Loss 降下来了，夹爪预测越界的情况反而变多了。顺着这个问题，我开始研究机器人学习中的数据质量和模型评测。
 
-**[手册写的是 .10，报错为什么提到 .100？](https://github.com/Qiuhui-China/rdk-studio-guide)**<br>
-从 RDK Studio 连接 X5 时的地址冲突开始，选择你看到的现象，生成一份排查记录。 [RDK Studio Guide · 下载练习包](https://github.com/Qiuhui-China/rdk-studio-guide/archive/refs/heads/main.zip)
+- [SO-101 ACT Lab](https://github.com/Qiuhui-China/so101-act-lab) · 机械臂模仿学习与模型评测
+- [Robot Data Inspector](https://github.com/Qiuhui-China/robot-data-inspector) · 机器人训练数据检查工具
+- [RDK Studio Guide](https://github.com/Qiuhui-China/rdk-studio-guide) · 开发者常见问题排查指南
 
-## 我给地瓜机器人提交的改进
+## 💡 一些做过的有趣东西
 
-- [robot-learning-platform #129](https://github.com/D-Robotics/robot-learning-platform/pull/129) · 给按示范编号存放的视频增加逐段帧数校验，同时保留合法的共享分片。附最小复现和回归测试。
-- [rdk-device-skills #3](https://github.com/D-Robotics/rdk-device-skills/pull/3) · 对照不同分支的示例，补充从臂 ID 和标定文件的核对步骤。
+- **MoMo** — 一个桌面陪伴机器人，和队友一起在北回归线极客节拿了奖。
+- **[CyberBlessing](https://github.com/Qiuhui-China/CyberBlessing)** — 一个结合东方祈福文化和 AI 的情绪陪伴硬件。
+- **[NovelFactory](https://github.com/Qiuhui-China/NovelFactory)** — 尝试让几个 AI Agent 分工合作，写出一篇完整的小说。
+- **[Nuance](https://github.com/Qiuhui-China/Nuance)** — 帮助人们表达那些不太容易说出口的话。
 
-## 社区与教学
+## 🌱 也喜欢和大家一起创造
 
-我在 BuilderX 负责重庆[雾客松](https://wakeathon.builderx.club/)的技术命题，也在北京大学上海校友会 AI 协会组织技术交流、主讲亲子创造营。如果你试过上面的项目，欢迎在对应仓库提 Issue，告诉我哪一步最难跟上。
+目前在 BuilderX 社区参与重庆[雾客松](https://wakeathon.builderx.club/)的筹备，负责技术与命题。也是北京大学上海校友会 AI 协会的副秘书长，组织过技术交流、企业参访，自己也主讲过亲子创造营。
 
-[个人网站](https://qiuhui.org/)  ·  [联系我](mailto:qiuhui@pku.org.cn)
+最近开始参与地瓜机器人的开源项目，提交了两项改进。
+
+- [机器人数据转换中的视频串帧问题](https://github.com/D-Robotics/robot-learning-platform/pull/129)
+- [机械臂标定与部署文档完善](https://github.com/D-Robotics/rdk-device-skills/pull/3)
+
+欢迎来[我的个人网站](https://qiuhui.org/)逛逛。
